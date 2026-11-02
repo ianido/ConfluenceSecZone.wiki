@@ -1,5 +1,3 @@
-# Problem and Solution
-
 ## The problem
 
 Confluence permissions are **per page** (and per space). That makes it hard to keep one paragraph of a shared page
