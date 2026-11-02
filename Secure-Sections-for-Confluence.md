@@ -1,5 +1,3 @@
-# Secure Sections for Confluence
-
 A **Forge-hosted macro for Confluence Cloud** that lets you put confidential rich-text sections inside a normal page
 and give each section its **own permissions**, independent of who can view or edit the page.
 
