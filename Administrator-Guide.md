@@ -1,4 +1,3 @@
-# Administrator Guide
 
 For Confluence site administrators and section administrators.
 
