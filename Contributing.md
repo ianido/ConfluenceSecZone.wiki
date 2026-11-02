@@ -1,5 +1,3 @@
-# Contributing
-
 Contributions are welcome through **pull requests only**. Nothing is pushed directly to `main`: every change needs
 passing CI, a signed history and approval from the maintainer.
 
