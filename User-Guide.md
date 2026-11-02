@@ -1,4 +1,3 @@
-# User Guide
 
 > The screenshots come from the project's UI test harness (the real macro UI and handlers running in a browser with an
 > in-memory store), not from a live Confluence site. The layout inside Confluence is the same.
