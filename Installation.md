@@ -1,4 +1,3 @@
-# Installation
 
 > Install it first on a **dedicated development site**. The project is an internal test candidate and has not been
 > verified end to end on a production Confluence yet ([[Security and Status]]).
