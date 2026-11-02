@@ -1,5 +1,3 @@
-# Security and Status
-
 ## Status
 
 **Internal test candidate.** Complete enough to be tested by people on a dedicated Forge development site. It is
